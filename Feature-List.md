@@ -6,11 +6,13 @@
 * Users can't use certain features without logging in (like reviews and favorites).
 * Logged in users and logged out users are directed to the index of all plants
 
-
 ## 2. Plants
 * View All Plants: Users, whether logged in or not, can browse all plants on the index page.
 * Navigation: Users can access different plant categories (all plants, giant plants, pet-friendly plants) through the sub-navigation bar.
 * Plant Details: Users can view the details of a specific plant on the product/:productname/ page.
+* Create a plant listing 
+* Edit a plant listing 
+* Delete a plant listing 
 
 ## 3. Cart
 * View Cart: Users can see the contents of their cart by clicking on the cart icon, opening a modal that displays the items.
@@ -31,5 +33,8 @@
 * Remove from Favorites: Users can remove a plant from their favorites list by clicking the "Remove from Favorites" button on the plant's detail page or the /favorites page.
 
 # Bonus Features 
-## 6. Plant care guides 
-## 7. Plants bought tracker 
+## 6. AWS 
+* When adding a review, logged in users can upload a picture that will get uploaded to AWS 
+* When creating a user you can upload a picture 
+## 8. Search 
+* Search for any plant from the shop page through a backend fetch 
