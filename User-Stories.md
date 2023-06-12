@@ -49,19 +49,36 @@
   * As a logged in or logged out user on `product/:productname/` 
     * I can see details of that plant 
 
+### Create a Plant listing
+* As a logged in user I can create a plant listing
+  * by going to `/myaccount` I can select sell a plant to access a form page to enter details of a plant:
+    * These details will include giant plant, pet friendly, images, price, bio 
+    * The new plant listing should be visible to all users 
+
+### Edit a plant listing
+* As a logged in user I can update the plants I have listed for sale by going on `/myaccount` page 
+  * I can navigate to the "My Plants" section to view a list of plants I have listed for sale.
+  * I can select the specific plant listing I want to edit.
+  * This will redirect me to a page where I can modify the information, such as plant type, images, price, and bio.
+
+
+### Delete a plant listing
+* As a logged in user I can delete a plant listing by going to my account homepage and clicking on my plants
+  * Deleted plants should not be visible to anyone 
+
 ## Cart 
 
 ### View what is in my cart 
 * From any page I should be able to see what is in my cart by clicking on a cart icon 
   * this should open a modal off to the side that shows me everything in my cart 
 
-### Add to a cart 
+### Add to cart 
 * From a plant's details I should be able to add to a cart 
 
-### Edit the cart items
+### Edit cart items
 * I should be able to edit how many of each item is in a cart 
 
-### Delete from a cart 
+### Delete from cart 
 * from the checkout cart modal I should be able to delete anything that is in my cart 
 
 ## Reviews 
