@@ -2,7 +2,6 @@
 ![image](https://github.com/duranbeverly/be-leaf/assets/16271827/d67517d3-a751-4f9c-8607-cde2192fe8d3)
 ![image](https://github.com/duranbeverly/be-leaf/assets/16271827/49b84c23-d9a9-4e3e-bd0e-9e228d30219d)
 ![image](https://github.com/duranbeverly/be-leaf/assets/16271827/e8709ccc-2f70-4a45-a203-ff859f1303a7)
-![image](https://github.com/duranbeverly/be-leaf/assets/16271827/e59b4e1b-18a7-4e9f-af05-5fbb6ea5c8bc)
 ![image](https://github.com/duranbeverly/be-leaf/assets/16271827/168f6baa-c5d0-4fc5-b47c-8182a345cda0)
 ![image](https://github.com/duranbeverly/be-leaf/assets/16271827/1c9b9dda-c363-4941-84f3-267ce296902f)
 ![image](https://github.com/duranbeverly/be-leaf/assets/16271827/abbf79af-8cd4-4980-bb6e-2b5123868461)
